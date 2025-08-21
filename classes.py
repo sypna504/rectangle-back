@@ -4,7 +4,7 @@ def is_square(a,b):
     return False
 class rectangle:
     def __init__(self):
-        while True:
+        while True: #sjhajhsjahsjadhjh
             try:
                 self.a=int(input("введите длинну прямоугольника "))
                 if self.a<0:
